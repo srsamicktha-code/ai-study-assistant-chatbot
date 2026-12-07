@@ -131,3 +131,11 @@ Through this project, I got the opportunity to work with Python, Flask, JavaScri
 I also learned how to connect an AI API with a web application and how conversation history can be used to understand follow-up questions.
 
 This project helped me understand the basic development process of an AI chatbot.
+
+## Screenshots
+
+### AI Response
+![AI Response](screenshots/chat-response.png)
+
+### Conversation Memory
+![Conversation Memory](screenshots/conversation-memory.png)
