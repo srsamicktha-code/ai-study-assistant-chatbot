@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="bot-icon">AI</div>
+
+            <div class="header-info">
+                <h2>Study Assistant</h2>
+                <p>AI-powered learning companion</p>
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                Online
+            </div>
+        </header>
+
+        <!-- Chat Messages -->
+        <main class="chat-messages" id="chatMessages">
+
+            <div class="welcome-section">
+                <div class="welcome-icon">✦</div>
+                <h2>Hello! How can I help you today?</h2>
+                <p>
+                    Ask me anything about programming, mathematics,
+                    science, or your studies.
+                </p>
+            </div>
+
+            <div class="message bot-message">
+                <div class="message-avatar">AI</div>
+
+                <div class="message-content">
+                    <p>
+                        Hi! I'm your AI Study Assistant.
+                        What would you like to learn today?
+                    </p>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Chat Input -->
+        <footer class="chat-input-area">
+
+            <div class="input-container">
+
+                <textarea
+                    id="userInput"
+                    placeholder="Ask your study question..."
+                    rows="1"
+                ></textarea>
+
+                <button id="sendButton" type="button">
+                    ➤
+                </button>
+
+            </div>
+
+            <p class="input-note">
+                AI Study Assistant · Learn something new today
+            </p>
+
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
